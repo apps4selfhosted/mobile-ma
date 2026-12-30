@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Feature ideas and voting
+    url: https://github.com/apps4selfhosted/mobile-ma/discussions/30
+    about: Vote for what comes next, or suggest an idea of your own.
   - name: Frequently asked questions
     url: https://www.mobile-ma.app/en/faq/
     about: Connection problems, players not appearing, purchases — start here.
