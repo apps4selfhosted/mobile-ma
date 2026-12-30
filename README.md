@@ -122,7 +122,7 @@ in the iOS Keychain and sync via iCloud between your own devices only.
 This repository is the public place for bug reports and feature requests:
 
 - 🐞 [Report a bug](https://github.com/apps4selfhosted/mobile-ma/issues/new?template=bug_report.yml)
-- 💡 [Request a feature](https://github.com/apps4selfhosted/mobile-ma/issues/new?template=feature_request.yml)
+- 💡 [Request a feature](https://github.com/apps4selfhosted/mobile-ma/discussions/categories/ideas)
 - ❓ [Frequently asked questions](https://www.mobile-ma.app/en/faq/)
 
 Prefer not to post publicly? The [support form](https://www.mobile-ma.app/en/support/) reaches the
